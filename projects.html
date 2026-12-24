@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Projects | Nageswaran</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <nav class="navbar">
+    <a href="index.html" class="logo">Nageswaran<span>.</span></a>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="experience.html">Experience & Education</a></li>
+      <li><a href="projects.html" class="active">Projects</a></li>
+      <li><a href="skills.html">Skills</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+    <button id="theme-toggle" class="theme-toggle">Light Mode</button>
+  </nav>
+
+  <header class="page-header">
+    <div class="container">
+      <div class="breadcrumbs"><a href="index.html">Home</a> / <span>Projects</span></div>
+      <h1>Projects</h1>
+      <p>Filter through my academic and freelance work across Web Development, Networking, and Server Management. Click any card for full details.</p>
+    </div>
+  </header>
+
+  <section>
+    <div class="container">
+      <!-- Filter Buttons -->
+      <div class="filter-bar">
+        <button class="filter-btn active" data-filter="all">All</button>
+        <button class="filter-btn" data-filter="web">Web Development</button>
+        <button class="filter-btn" data-filter="networking">Networking</button>
+        <button class="filter-btn" data-filter="server">Server Management</button>
+      </div>
+
+      <!-- Project Cards -->
+      <div class="grid-3">
+        <div class="card project-card"
+             data-category="networking"
+             data-title="Enterprise Campus Network Topology"
+             data-img="project1.jpg"
+             data-tech="Cisco Router, , VLANs, ACLs, DHCP"
+             data-full-desc="Designed and simulated a network for University Project featuring inter-VLAN routing, DNS, DHCP, SOAR, NMS and strict Access Control Lists (ACLs) to isolate guest and administrative traffic.">
+          <div>
+            <span class="badge badge-accent">Networking</span>
+            <h3 style="margin-top:12px;">Enterprise Campus Network</h3>
+            <p>Designed and deployed a network project for University project.</p>
+          </div>
+          <div class="project-tech">
+            <span class="badge">Cisco</span>
+            <span class="badge">BGP</span>
+            <span class="badge">VLAN</span>
+            <span class="badge">SOAR</span>
+            <span class="badge">EMAIL SERVER</span>
+            <span class="badge">DNS</span>
+            <span class="badge">NMS</span>
+          </div>
+        </div>
+
+        <div class="card project-card"
+             data-category="server"
+             data-title="Dockerized Home Lab & Reverse Proxy"
+             data-img="project2.png"
+             data-tech="Ubuntu Server, Docker, Nginx Proxy Manager, Cloudflare, WireGuard"
+             data-full-desc="Built and hardened a self-hosted Linux server running multiple containerized services behind an Nginx reverse proxy with automated Let's Encrypt SSL certificates and encrypted remote access via WireGuard VPN.">
+          <div>
+            <span class="badge badge-accent">Server Management</span>
+            <h3 style="margin-top:12px;">Dockerized Home Lab</h3>
+            <p>Self-hosted Linux infrastructure with Nginx SSL and WireGuard VPN.</p>
+          </div>
+          <div class="project-tech">
+            <span class="badge">Linux</span>
+            <span class="badge">Docker</span>
+            <span class="badge">Nginx</span>
+          </div>
+        </div>
+
+        <div class="card project-card"
+             data-category="web"
+             data-title="Temple Website"
+             data-img="web1.png"
+             data-tech="HTML5, CSS3, JavaScript, Responsive Design, Dark/Light Mode"
+             data-full-desc="Designed website for a temple. This website integrated with Google Calender event management.">
+          <div>
+            <span class="badge badge-accent">Web Development</span>
+            <h3 style="margin-top:12px;">Temple Website</h3>
+            <p>Developed website with Google Calender integration.</p>
+          </div>
+          <div class="project-tech">
+            <span class="badge">HTML</span>
+            <span class="badge">CSS</span>
+            <span class="badge">JavaScript</span>
+            <span class="badge">Google Calender API</span>
+          </div>
+        </div>
+      </div>
+
+
+      
+    </section>
+
+    
+  <!-- Project Detail Modal -->
+  <div id="project-modal" class="modal">
+    <div class="modal-content">
+      <span class="modal-close">&times;</span>
+      <img id="modal-img" src="" alt="Project Preview" class="modal-img">
+      <span id="modal-cat" class="badge badge-accent"></span>
+      <h2 id="modal-title" style="margin: 12px 0;"></h2>
+      <p id="modal-desc" style="color: var(--text-muted); margin-bottom: 20px;"></p>
+      <p><strong>Technologies Used:</strong> <span id="modal-tech"></span></p>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <h4>Nageswaran</h4>
+          <p>Network Engineer & UTeM student focused on reliable infrastructure, Linux servers, and minimalist web development.</p>
+        </div>
+        <div>
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="experience.html">Experience & Education</a></li>
+            <li><a href="projects.html">Projects</a></li>
+            <li><a href="skills.html">Skills</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Contact Details</h4>
+          <p>Email: nageswaran1610@gmail.com</p>
+          <p>Location: Rawang, Selangor, Malaysia</p>
+          <p><a href="https://github.com/NageswaranSundaraju" target="_blank">GitHub</a> · <a href="https://www.linkedin.com/in/nageswaran-sundaraju-b803a720a/" target="_blank">LinkedIn</a></p>
+        </div>
+      </div>
+      <div class="footer-bottom">© 2026 Nageswaran. All rights reserved.</div>
+    </div>
+  </footer>
+  
+  <script src="script.js"></script>
+</body>
+</html>

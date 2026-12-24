@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact | Nageswaran</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <nav class="navbar">
+    <a href="index.html" class="logo">Nageswaran<span>.</span></a>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="experience.html">Experience & Education</a></li>
+      <li><a href="projects.html">Projects</a></li>
+      <li><a href="skills.html">Skills</a></li>
+      <li><a href="contact.html" class="active">Contact</a></li>
+    </ul>
+    <button id="theme-toggle" class="theme-toggle">Light Mode</button>
+  </nav>
+
+  <header class="page-header">
+    <div class="container">
+      <div class="breadcrumbs"><a href="index.html">Home</a> / <span>Contact</span></div>
+      <h1>Contact Me</h1>
+      <p>Available for internships, networking roles, server administration, and freelance web development projects.</p>
+    </div>
+  </header>
+
+  <section>
+    <div class="container contact-grid">
+      <div>
+        <h2 class="section-title">Get In Touch</h2>
+        <div class="card" style="margin-bottom: 16px;">
+          <h3>Email</h3>
+          <p><a href="mailto:nageswaran1610@gmail.com" style="color: var(--accent);">nageswaran@email.com</a></p>
+        </div>
+        <div class="card" style="margin-bottom: 16px;">
+          <h3>LinkedIn</h3>
+          <p><a href="https://www.linkedin.com/in/nageswaran-sundaraju-b803a720a/" target="_blank" style="color: var(--accent);">linkedin.com/in/yourprofile ↗</a></p>
+        </div>
+        <div class="card">
+          <h3>GitHub</h3>
+          <p><a href="https://github.com/NageswaranSundaraju" target="_blank" style="color: var(--accent);">github.com/yourusername ↗</a></p>
+        </div>
+      </div>
+
+      <div class="card">
+        <h3 style="margin-bottom: 20px;">Send a Message</h3>
+        <form onsubmit="event.preventDefault(); alert('Message sent! (Demo form)');">
+          <div class="form-group">
+            <label for="name">Name</label>
+            <input type="text" id="name" placeholder="Your Name" required>
+          </div>
+          <div class="form-group">
+            <label for="email">Email</label>
+            <input type="email" id="email" placeholder="your@email.com" required>
+          </div>
+          <div class="form-group">
+            <label for="message">Message</label>
+            <textarea id="message" rows="5" placeholder="How can I help you?" required></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary" style="width: 100%;">Send Message</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <h4>Nageswaran</h4>
+          <p>Network Engineer & UTeM student focused on reliable infrastructure, Linux servers, and minimalist web development.</p>
+        </div>
+        <div>
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="experience.html">Experience & Education</a></li>
+            <li><a href="projects.html">Projects</a></li>
+            <li><a href="skills.html">Skills</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Contact Details</h4>
+          <p>Email: nageswaran1610@gmail.com</p>
+          <p>Location: Rawang, Selangor, Malaysia</p>
+          <p><a href="https://github.com/NageswaranSundaraju" target="_blank">GitHub</a> · <a href="https://www.linkedin.com/in/nageswaran-sundaraju-b803a720a/" target="_blank">LinkedIn</a></p>
+        </div>
+      </div>
+      <div class="footer-bottom">© 2026 Nageswaran. All rights reserved.</div>
+    </div>
+  </footer>
+  
+  <script src="script.js"></script>
+</body>
+</html>
