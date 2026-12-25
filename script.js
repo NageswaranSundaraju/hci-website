@@ -117,4 +117,39 @@ if (modal) {
   });
 }
 
+// Contact Form Under-Development Pop-up (Page 5)
+const contactForm = document.getElementById('contact-form');
+const devModal = document.getElementById('dev-modal');
+const devModalClose = document.getElementById('dev-modal-close');
+const devModalOk = document.getElementById('dev-modal-ok');
+
+function closeDevModal() {
+  if (!devModal) return;
+  devModal.classList.remove('open');
+  devModal.setAttribute('aria-hidden', 'true');
+}
+
+if (contactForm && devModal) {
+  contactForm.addEventListener('submit', (e) => {
+    e.preventDefault();
+    devModal.classList.add('open');
+    devModal.setAttribute('aria-hidden', 'false');
+  });
+}
+
+if (devModalClose) devModalClose.addEventListener('click', closeDevModal);
+if (devModalOk) devModalOk.addEventListener('click', closeDevModal);
+
+if (devModal) {
+  devModal.addEventListener('click', (e) => {
+    if (e.target === devModal) closeDevModal();
+  });
+}
+
+document.addEventListener('keydown', (e) => {
+  if (e.key === 'Escape' && devModal && devModal.classList.contains('open')) {
+    closeDevModal();
+  }
+});
+
 
